@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:18-08:00",
+ "updated": "2026-11-30T20:35-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -5950,10 +5950,10 @@
    "raw_time": "9:00-10:00 am",
    "start": "09:00",
    "end": "10:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-11-30",
-   "full_since": null
+   "full_since": "2026-11-30"
   },
   {
    "id": "Tenderloin Community Elementary|2026-12-01|9:00-10am",
@@ -6130,10 +6130,10 @@
    "raw_time": "8:20-9:10am",
    "start": "08:20",
    "end": "09:10",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-11-30",
-   "full_since": null
+   "full_since": "2026-11-30"
   },
   {
    "id": "Key Elementary|2026-12-02|8:30-9:30am",
@@ -6220,10 +6220,10 @@
    "raw_time": "9:30-10:30 AM",
    "start": "09:30",
    "end": "10:30",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-11-30",
-   "full_since": null
+   "full_since": "2026-11-30"
   },
   {
    "id": "Sunset Elementary|2026-12-02|9:40am-10:40am",
@@ -6730,10 +6730,10 @@
    "raw_time": "10:00-10:50am",
    "start": "10:00",
    "end": "10:50",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-11-30",
-   "full_since": null
+   "full_since": "2026-11-30"
   },
   {
    "id": "Spring Valley Science Elementary|2026-12-07|8:30-9:30am",
@@ -7270,10 +7270,10 @@
    "raw_time": "8:30-10:00 am",
    "start": "08:30",
    "end": "10:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-10-17",
-   "full_since": "2026-10-17"
+   "last_seen": "2026-11-30",
+   "full_since": null
   },
   {
    "id": "Malcolm X Elementary|2026-12-10|9:00-10:00am",
@@ -10660,10 +10660,10 @@
    "raw_time": "9:00 am-10:00 am",
    "start": "09:00",
    "end": "10:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
-   "full_since": "2026-11-24"
+   "last_seen": "2026-11-30",
+   "full_since": null
   },
   {
    "id": "McLaren Early Education School|2027-02-19|9:00-10:00am",
