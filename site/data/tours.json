@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:22-08:00",
+ "updated": "2026-12-02T14:16-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -6370,10 +6370,10 @@
    "raw_time": "8am-9am",
    "start": "08:00",
    "end": "09:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-02",
-   "full_since": null
+   "full_since": "2026-12-02"
   },
   {
    "id": "Alamo Elementary|2026-12-04|8:15-9:15am",
@@ -6385,10 +6385,10 @@
    "raw_time": "8:15-9:15 am",
    "start": "08:15",
    "end": "09:15",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-01",
-   "full_since": "2026-12-02"
+   "last_seen": "2026-12-02",
+   "full_since": null
   },
   {
    "id": "Marshall Elementary|2026-12-04|8:30-10am",
@@ -9475,10 +9475,10 @@
    "raw_time": "8:15-9:15 am",
    "start": "08:15",
    "end": "09:15",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-06",
    "last_seen": "2026-12-02",
-   "full_since": null
+   "full_since": "2026-12-02"
   },
   {
    "id": "Garfield Elementary|2027-01-15|8:30-9:30am",
