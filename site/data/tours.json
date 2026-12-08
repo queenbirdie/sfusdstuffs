@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:17-08:00",
+ "updated": "2026-12-07T19:27-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -772,7 +772,7 @@
    "grades": "Pre-K, TK-1",
    "link": "https://forms.gle/rDwhWjjHnDj4qTQ29",
    "note": "",
-   "status": "",
+   "status": "Full: interest list only",
    "profile_url": "https://www.sfusd.edu/school/mission-bay-school",
    "start": null,
    "end": null,
@@ -7405,10 +7405,10 @@
    "raw_time": "8:15-9:15 am",
    "start": "08:15",
    "end": "09:15",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-10-30",
-   "full_since": "2026-10-31"
+   "last_seen": "2026-12-07",
+   "full_since": null
   },
   {
    "id": "Alvarado Elementary|2026-12-11|8:30-9:30am",
@@ -7540,10 +7540,10 @@
    "raw_time": "9:30-10:45am",
    "start": "09:30",
    "end": "10:45",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-03",
-   "full_since": "2026-12-04"
+   "last_seen": "2026-12-07",
+   "full_since": null
   },
   {
    "id": "Visitacion Valley Elementary|2026-12-11|9:30-10:30am",
@@ -8050,10 +8050,10 @@
    "raw_time": "8:30-9:30am",
    "start": "08:30",
    "end": "09:30",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-07",
-   "full_since": null
+   "full_since": "2026-12-07"
   },
   {
    "id": "Bryant Elementary|2026-12-16|9:00-10:00am",
@@ -9655,10 +9655,10 @@
    "raw_time": "8:30-9:15am",
    "start": "08:30",
    "end": "09:15",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-07",
-   "full_since": null
+   "full_since": "2026-12-07"
   },
   {
    "id": "Stevenson Elementary|2027-01-19|8:30-9:30am",
@@ -10645,10 +10645,10 @@
    "raw_time": "10:00-11:00 AM",
    "start": "10:00",
    "end": "11:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-05",
-   "full_since": "2026-12-06"
+   "last_seen": "2026-12-07",
+   "full_since": null
   },
   {
    "id": "Spring Valley Science Elementary|2027-02-01|8:30-9:30am",
