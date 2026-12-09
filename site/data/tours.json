@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:31-08:00",
+ "updated": "2026-12-08T16:37-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -561,7 +561,7 @@
    "grades": "TK-8",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSc9jhBJ9eLBUUoRVQPYLb6sKmBLVl_c14cpvPFQlW3hIdQoJA/viewform",
    "note": "",
-   "status": "Full: interest list only",
+   "status": "",
    "profile_url": "https://www.sfusd.edu/school/lawton-alternative-school-k-8",
    "start": null,
    "end": null,
@@ -1355,7 +1355,7 @@
    "grades": "Pre-K, TK",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
    "note": "TK feeds into Lilienthal K-8, New Traditions ES, Peabody ES, or Yick Wo ES",
-   "status": "Full: interest list only",
+   "status": "",
    "profile_url": "https://www.sfusd.edu/school/tule-elk-park-early-education-school",
    "start": null,
    "end": null,
@@ -7015,10 +7015,10 @@
    "raw_time": "8:20-9:10am",
    "start": "08:20",
    "end": "09:10",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-08",
-   "full_since": null
+   "full_since": "2026-12-08"
   },
   {
    "id": "Serra Elementary|2026-12-09|8:30-9:10am",
@@ -7405,10 +7405,10 @@
    "raw_time": "8:15-9:15 am",
    "start": "08:15",
    "end": "09:15",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-08",
-   "full_since": null
+   "full_since": "2026-12-08"
   },
   {
    "id": "Alvarado Elementary|2026-12-11|8:30-9:30am",
@@ -7540,10 +7540,10 @@
    "raw_time": "9:30-10:45am",
    "start": "09:30",
    "end": "10:45",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-08",
-   "full_since": null
+   "full_since": "2026-12-08"
   },
   {
    "id": "Visitacion Valley Elementary|2026-12-11|9:30-10:30am",
@@ -7570,10 +7570,10 @@
    "raw_time": "10:00-11:00 am",
    "start": "10:00",
    "end": "11:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-12",
-   "full_since": "2026-11-13"
+   "last_seen": "2026-12-08",
+   "full_since": null
   },
   {
    "id": "Carmichael\u00a0TK-8 School|2026-12-11|10:00-10:30am",
@@ -7735,10 +7735,10 @@
    "raw_time": "9:30am - 10:30am",
    "start": "09:30",
    "end": "10:30",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-22",
-   "full_since": "2026-11-23"
+   "last_seen": "2026-12-08",
+   "full_since": null
   },
   {
    "id": "Rooftop TK-8 School|2026-12-14|10:00-11:00am",
@@ -8937,6 +8937,21 @@
    "end": "11:00",
    "status": "open",
    "first_seen": "2026-10-29",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
+   "id": "Tule Elk Park Early Education School|2027-01-08|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-01-08",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "full_since": null
   },
@@ -10231,6 +10246,21 @@
    "full_since": null
   },
   {
+   "id": "Tule Elk Park Early Education School|2027-01-22|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-01-22",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
    "id": "Ulloa Elementary|2027-01-22|10:00-11:00am",
    "school": "Ulloa Elementary",
    "grades": "TK-5",
@@ -10771,6 +10801,21 @@
    "full_since": null
   },
   {
+   "id": "Tule Elk Park Early Education School|2027-02-05|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-02-05",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
    "id": "Redding Elementary|2027-02-05|10:30-11:30am",
    "school": "Redding Elementary",
    "grades": "TK-5",
@@ -10951,6 +10996,21 @@
    "full_since": null
   },
   {
+   "id": "Tule Elk Park Early Education School|2027-03-05|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-03-05",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
    "id": "Redding Elementary|2027-03-05|10:30-11:30am",
    "school": "Redding Elementary",
    "grades": "TK-5",
@@ -11112,6 +11172,21 @@
    "end": "10:00",
    "status": "open",
    "first_seen": "2026-10-09",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
+   "id": "Tule Elk Park Early Education School|2027-03-19|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-03-19",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "full_since": null
   },
@@ -11356,6 +11431,21 @@
    "full_since": null
   },
   {
+   "id": "Tule Elk Park Early Education School|2027-04-09|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-04-09",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
    "id": "McLaren Early Education School|2027-04-16|9:00-10:00am",
    "school": "McLaren Early Education School",
    "grades": "Pre-K, TK",
@@ -11412,6 +11502,21 @@
    "end": "10:00",
    "status": "open",
    "first_seen": "2026-10-06",
+   "last_seen": "2026-12-08",
+   "full_since": null
+  },
+  {
+   "id": "Tule Elk Park Early Education School|2027-05-07|10:00-11:00am",
+   "school": "Tule Elk Park Early Education School",
+   "grades": "Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSe5_WH3IJ3NRXqnIduat7LFflffTwYiWmXaGWWSCzzmBlrD2g/viewform",
+   "date": "2027-05-07",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
    "full_since": null
   },
