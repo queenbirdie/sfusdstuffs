@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:12-08:00",
+ "updated": "2026-12-09T20:59-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -1043,7 +1043,7 @@
    "grades": "Pre-K, TK",
    "link": "https://forms.gle/1y2hXN2QgAdqEdte6",
    "note": "",
-   "status": "",
+   "status": "Full: interest list only",
    "profile_url": "https://www.sfusd.edu/school/san-miguel-early-education-school",
    "start": null,
    "end": null,
@@ -7420,10 +7420,10 @@
    "raw_time": "8:30-9:30am",
    "start": "08:30",
    "end": "09:30",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-24",
-   "full_since": "2026-11-25"
+   "last_seen": "2026-12-09",
+   "full_since": null
   },
   {
    "id": "Feinstein Elementary|2026-12-11|8:30-9:30",
@@ -7570,10 +7570,10 @@
    "raw_time": "10:00-11:00 am",
    "start": "10:00",
    "end": "11:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-09",
-   "full_since": null
+   "full_since": "2026-12-09"
   },
   {
    "id": "Carmichael\u00a0TK-8 School|2026-12-11|10:00-10:30am",
@@ -7752,6 +7752,21 @@
    "end": "11:00",
    "status": "open",
    "first_seen": "2026-10-05",
+   "last_seen": "2026-12-09",
+   "full_since": null
+  },
+  {
+   "id": "Stockton Early Education School|2026-12-14|10:30-11:30am",
+   "school": "Stockton Early Education School",
+   "grades": "Toddler, Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLScQCvqzTgXNf6l1Y7pcsFykC4EYKUA79TEqh4TjU9GnXiSSDg/viewform",
+   "date": "2026-12-14",
+   "time": "10:30\u201311:30 AM",
+   "raw_time": "10:30-11:30 am",
+   "start": "10:30",
+   "end": "11:30",
+   "status": "open",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "full_since": null
   },
@@ -8275,10 +8290,10 @@
    "raw_time": "10:00:00-10:30 AM",
    "start": null,
    "end": null,
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-09",
-   "full_since": null
+   "full_since": "2026-12-09"
   },
   {
    "id": "San Miguel Early Education School|2026-12-19|10:00:00-10:30am",
@@ -8755,10 +8770,10 @@
    "raw_time": "8:15-9:15 am",
    "start": "08:15",
    "end": "09:15",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-09",
-   "full_since": null
+   "full_since": "2026-12-09"
   },
   {
    "id": "Alvarado Elementary|2027-01-08|8:30-9:30am",
@@ -9145,10 +9160,10 @@
    "raw_time": "9:00-10:00 am",
    "start": "09:00",
    "end": "10:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-09",
-   "full_since": null
+   "full_since": "2026-12-09"
   },
   {
    "id": "Yu K-8 School|2027-01-12|9:30-10:30am",
@@ -10486,6 +10501,21 @@
    "full_since": null
   },
   {
+   "id": "Stockton Early Education School|2027-01-26|10:30-11:30am",
+   "school": "Stockton Early Education School",
+   "grades": "Toddler, Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLScQCvqzTgXNf6l1Y7pcsFykC4EYKUA79TEqh4TjU9GnXiSSDg/viewform",
+   "date": "2027-01-26",
+   "time": "10:30\u201311:30 AM",
+   "raw_time": "10:30-11:30 am",
+   "start": "10:30",
+   "end": "11:30",
+   "status": "open",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "full_since": null
+  },
+  {
    "id": "Flynn Elementary|2027-01-27|7:50-9:00am",
    "school": "Flynn Elementary",
    "grades": "TK-5",
@@ -10705,10 +10735,10 @@
    "raw_time": "10:00-11:00 AM",
    "start": "10:00",
    "end": "11:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-09",
-   "full_since": null
+   "full_since": "2026-12-09"
   },
   {
    "id": "Spring Valley Science Elementary|2027-02-01|8:30-9:30am",
@@ -11221,6 +11251,21 @@
    "full_since": null
   },
   {
+   "id": "Stockton Early Education School|2027-03-19|10:30-11:30am",
+   "school": "Stockton Early Education School",
+   "grades": "Toddler, Pre-K, TK",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLScQCvqzTgXNf6l1Y7pcsFykC4EYKUA79TEqh4TjU9GnXiSSDg/viewform",
+   "date": "2027-03-19",
+   "time": "10:30\u201311:30 AM",
+   "raw_time": "10:30-11:30 am",
+   "start": "10:30",
+   "end": "11:30",
+   "status": "open",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "full_since": null
+  },
+  {
    "id": "Miraloma Elementary|2027-03-20|10:00-12:00",
    "school": "Miraloma Elementary",
    "grades": "TK-5",
@@ -11320,10 +11365,10 @@
    "raw_time": "10:30-11:30 am",
    "start": "10:30",
    "end": "11:30",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-27",
    "last_seen": "2026-12-09",
-   "full_since": null
+   "full_since": "2026-12-09"
   },
   {
    "id": "Ortega Elementary|2027-03-24|8:30-9:30am",
