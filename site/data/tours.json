@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:14-08:00",
+ "updated": "2026-12-12T21:34-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -7750,10 +7750,10 @@
    "raw_time": "10:00-11:00 am",
    "start": "10:00",
    "end": "11:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-10",
-   "full_since": "2026-12-10"
+   "last_seen": "2026-12-12",
+   "full_since": null
   },
   {
    "id": "Stockton Early Education School|2026-12-14|10:30-11:30am",
@@ -8185,10 +8185,10 @@
    "raw_time": "8:30-9:30am",
    "start": "08:30",
    "end": "09:30",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-06",
-   "full_since": "2026-12-07"
+   "last_seen": "2026-12-12",
+   "full_since": null
   },
   {
    "id": "Chinese Immersion School|2026-12-18|9:00-10:00am",
