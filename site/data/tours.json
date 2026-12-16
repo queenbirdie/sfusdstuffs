@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:56-08:00",
+ "updated": "2026-12-15T22:56-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -8050,10 +8050,10 @@
    "raw_time": "8:20-9:10am",
    "start": "08:20",
    "end": "09:10",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-15",
-   "full_since": null
+   "full_since": "2026-12-15"
   },
   {
    "id": "Garfield Elementary|2026-12-16|8:30-9:30am",
@@ -8185,10 +8185,10 @@
    "raw_time": "8:30-9:30am",
    "start": "08:30",
    "end": "09:30",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-15",
-   "full_since": null
+   "full_since": "2026-12-15"
   },
   {
    "id": "Chinese Immersion School|2026-12-18|9:00-10:00am",
@@ -8215,10 +8215,10 @@
    "raw_time": "9:00 - 10:00 am",
    "start": "09:00",
    "end": "10:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
-   "full_since": null
+   "full_since": "2026-12-15"
   },
   {
    "id": "Cobb Elementary|2026-12-18|9:00-10:00am",
@@ -8890,10 +8890,10 @@
    "raw_time": "8:30-10:00 am",
    "start": "08:30",
    "end": "10:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-10-22",
-   "full_since": "2026-10-23"
+   "last_seen": "2026-12-15",
+   "full_since": null
   },
   {
    "id": "Sherman Elementary|2027-01-08|9:00-10:00am",
