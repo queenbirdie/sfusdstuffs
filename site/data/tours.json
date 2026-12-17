@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:08-08:00",
+ "updated": "2026-12-16T22:48-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -1258,7 +1258,7 @@
    "grades": "K-5",
    "link": "https://docs.google.com/forms/u/2/d/e/1FAIpQLSeq3ihwxPo-L8UWZwupaa9ay1l5tN35OSyZ1clIfwP8YLS-mw/viewform",
    "note": "TK feeder at San Miguel EES",
-   "status": "Full: interest list only",
+   "status": "",
    "profile_url": "https://www.sfusd.edu/school/sunnyside-elementary-school",
    "start": null,
    "end": null,
@@ -8170,10 +8170,10 @@
    "raw_time": "8am-9am",
    "start": "08:00",
    "end": "09:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-22",
-   "full_since": "2026-11-23"
+   "last_seen": "2026-12-16",
+   "full_since": null
   },
   {
    "id": "Alvarado Elementary|2026-12-18|8:30-9:30am",
@@ -8185,10 +8185,10 @@
    "raw_time": "8:30-9:30am",
    "start": "08:30",
    "end": "09:30",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-12-15",
-   "full_since": "2026-12-15"
+   "last_seen": "2026-12-16",
+   "full_since": null
   },
   {
    "id": "Chinese Immersion School|2026-12-18|9:00-10:00am",
@@ -8305,10 +8305,10 @@
    "raw_time": "10:00:00-10:30 AM",
    "start": null,
    "end": null,
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
-   "full_since": "2026-12-09"
+   "last_seen": "2026-12-16",
+   "full_since": null
   },
   {
    "id": "San Miguel Early Education School|2026-12-19|10:00:00-10:30am",
@@ -10075,10 +10075,10 @@
    "raw_time": "10:00 - 11:00 am",
    "start": "10:00",
    "end": "11:00",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-18",
-   "full_since": "2026-11-19"
+   "last_seen": "2026-12-16",
+   "full_since": null
   },
   {
    "id": "Sutro Elementary|2027-01-20|10:00am-11:00am",
@@ -11545,10 +11545,10 @@
    "raw_time": "2:00-3:00 pm",
    "start": "14:00",
    "end": "15:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
-   "full_since": null
+   "full_since": "2026-12-16"
   },
   {
    "id": "West Portal Elementary|2027-03-19|8am-9am",
