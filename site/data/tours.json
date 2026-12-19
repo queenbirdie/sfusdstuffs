@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:44-08:00",
+ "updated": "2026-12-18T21:51-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -165,7 +165,7 @@
    "grades": "K-5",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeYdzPVlHgSsS5gsW7BVxzyyZkEYLeKBJcvk0HwlMeuEPjTJA/viewform",
    "note": "TK feeder at Stockton EES",
-   "status": "Full: interest list only",
+   "status": "",
    "profile_url": "https://www.sfusd.edu/school/john-yehall-chin-elementary-school",
    "start": null,
    "end": null,
@@ -371,7 +371,7 @@
    "grades": "Pre-K, TK-5",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfGKB9rGl5ZIy15j8V6KFqp7M4NvVaIOW0YGDBvsRaZyBnxuA/viewform",
    "note": "",
-   "status": "Full: interest list only",
+   "status": "",
    "profile_url": "https://www.sfusd.edu/school/grattan-elementary-school",
    "start": null,
    "end": null,
@@ -8656,6 +8656,21 @@
    "full_since": null
   },
   {
+   "id": "Chin Elementary|2027-01-06|10:00-11:00am",
+   "school": "Chin Elementary",
+   "grades": "K-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSeYdzPVlHgSsS5gsW7BVxzyyZkEYLeKBJcvk0HwlMeuEPjTJA/viewform",
+   "date": "2027-01-06",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "full_since": null
+  },
+  {
    "id": "Sunnyside Elementary|2027-01-06|10:00-11:00am",
    "school": "Sunnyside Elementary",
    "grades": "K-5",
@@ -9151,6 +9166,21 @@
    "full_since": null
   },
   {
+   "id": "Chin Elementary|2027-01-11|10:00-11:00am",
+   "school": "Chin Elementary",
+   "grades": "K-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSeYdzPVlHgSsS5gsW7BVxzyyZkEYLeKBJcvk0HwlMeuEPjTJA/viewform",
+   "date": "2027-01-11",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "full_since": null
+  },
+  {
    "id": "Longfellow Elementary|2027-01-11|10:00-10:45am",
    "school": "Longfellow Elementary",
    "grades": "TK-5",
@@ -9355,10 +9385,10 @@
    "raw_time": "8:20-9:10am",
    "start": "08:20",
    "end": "09:10",
-   "status": "full",
+   "status": "open",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-17",
-   "full_since": "2026-11-17"
+   "last_seen": "2026-12-18",
+   "full_since": null
   },
   {
    "id": "Ortega Elementary|2027-01-13|8:30-9:30am",
@@ -10062,6 +10092,21 @@
    "end": "10:40",
    "status": "open",
    "first_seen": "2026-10-09",
+   "last_seen": "2026-12-18",
+   "full_since": null
+  },
+  {
+   "id": "Chin Elementary|2027-01-20|10:00-11:00am",
+   "school": "Chin Elementary",
+   "grades": "K-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSeYdzPVlHgSsS5gsW7BVxzyyZkEYLeKBJcvk0HwlMeuEPjTJA/viewform",
+   "date": "2027-01-20",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "full_since": null
   },
@@ -10859,6 +10904,21 @@
    "first_seen": "2026-10-05",
    "last_seen": "2026-10-08",
    "full_since": "2026-10-09"
+  },
+  {
+   "id": "Chin Elementary|2027-01-27|10:00-11:00am",
+   "school": "Chin Elementary",
+   "grades": "K-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSeYdzPVlHgSsS5gsW7BVxzyyZkEYLeKBJcvk0HwlMeuEPjTJA/viewform",
+   "date": "2027-01-27",
+   "time": "10:00\u201311:00 AM",
+   "raw_time": "10:00-11:00 am",
+   "start": "10:00",
+   "end": "11:00",
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "full_since": null
   },
   {
    "id": "Lakeshore Elementary|2027-01-27|10:00-11:15am",
