@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:11-08:00",
+ "updated": "2026-12-19T21:48-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -371,7 +371,7 @@
    "grades": "Pre-K, TK-5",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfGKB9rGl5ZIy15j8V6KFqp7M4NvVaIOW0YGDBvsRaZyBnxuA/viewform",
    "note": "",
-   "status": "",
+   "status": "Full: interest list only",
    "profile_url": "https://www.sfusd.edu/school/grattan-elementary-school",
    "start": null,
    "end": null,
@@ -9385,10 +9385,10 @@
    "raw_time": "8:20-9:10am",
    "start": "08:20",
    "end": "09:10",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-19",
-   "full_since": null
+   "full_since": "2026-12-19"
   },
   {
    "id": "Ortega Elementary|2027-01-13|8:30-9:30am",
