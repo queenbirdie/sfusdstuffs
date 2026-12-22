@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:59-08:00",
+ "updated": "2026-12-21T23:13-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -1202,7 +1202,7 @@
    "grades": "TK-5",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSeZKcjtmijMw6YrRJXPqVU2A4pPT3MrPgRL4eUxeSCWT4Ebxg/viewform",
    "note": "",
-   "status": "",
+   "status": "Full: interest list only",
    "profile_url": "https://www.sfusd.edu/school/starr-king-elementary-school",
    "start": null,
    "end": null,
@@ -8800,10 +8800,10 @@
    "raw_time": "8am-9am",
    "start": "08:00",
    "end": "09:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-21",
-   "full_since": null
+   "full_since": "2026-12-21"
   },
   {
    "id": "Alamo Elementary|2027-01-08|8:15-9:15am",
@@ -11650,10 +11650,10 @@
    "raw_time": "8:30-10:00 am",
    "start": "08:30",
    "end": "10:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-21",
-   "full_since": null
+   "full_since": "2026-12-21"
   },
   {
    "id": "San Francisco Public Montessori Elementary|2027-03-19|9:00-10:00am",
