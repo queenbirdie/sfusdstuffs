@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:52-08:00",
+ "updated": "2026-12-23T22:56-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -8431,6 +8431,21 @@
    "full_since": null
   },
   {
+   "id": "El Dorado Elementary|2027-01-05|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-05",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
    "id": "Visitacion Valley Elementary|2027-01-05|9:30-10:30am",
    "school": "Visitacion Valley Elementary",
    "grades": "TK-5",
@@ -8941,6 +8956,21 @@
    "full_since": null
   },
   {
+   "id": "El Dorado Elementary|2027-01-08|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-08",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
    "id": "Sherman Elementary|2027-01-08|9:00-10:00am",
    "school": "Sherman Elementary",
    "grades": "TK-5",
@@ -9267,6 +9297,21 @@
    "end": "09:30",
    "status": "open",
    "first_seen": "2026-11-10",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
+   "id": "El Dorado Elementary|2027-01-12|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-12",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "full_since": null
   },
@@ -9766,6 +9811,21 @@
    "full_since": null
   },
   {
+   "id": "El Dorado Elementary|2027-01-15|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-15",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
    "id": "Guadalupe Elementary|2027-01-15|9:30-10:30am",
    "school": "Guadalupe Elementary",
    "grades": "Pre-K, TK-5",
@@ -9882,6 +9942,21 @@
    "end": "09:30",
    "status": "open",
    "first_seen": "2026-11-17",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
+   "id": "El Dorado Elementary|2027-01-19|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-19",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "full_since": null
   },
@@ -10411,6 +10486,21 @@
    "full_since": null
   },
   {
+   "id": "El Dorado Elementary|2027-01-22|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-22",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
    "id": "Monroe Elementary|2027-01-22|9:00-10:00am",
    "school": "Monroe Elementary",
    "grades": "K-5",
@@ -10692,6 +10782,21 @@
    "end": "09:30",
    "status": "open",
    "first_seen": "2026-11-24",
+   "last_seen": "2026-12-23",
+   "full_since": null
+  },
+  {
+   "id": "El Dorado Elementary|2027-01-26|9:00-10:00am",
+   "school": "El Dorado Elementary",
+   "grades": "Pre-K, TK-5",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSedbO2as7n1UncAj_F4Pm9fdlQduEZTqaWtRqsQ-E5Ab7ciOQ/viewform",
+   "date": "2027-01-26",
+   "time": "9:00\u201310:00 AM",
+   "raw_time": "9:00-10:00 am",
+   "start": "09:00",
+   "end": "10:00",
+   "status": "open",
+   "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "full_since": null
   },
