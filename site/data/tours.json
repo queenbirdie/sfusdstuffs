@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:43-08:00",
+ "updated": "2026-12-26T22:46-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -8,7 +8,7 @@
    "grades": "TK-5",
    "link": "https://docs.google.com/forms/d/e/1FAIpQLSfyup35MI3qBYfzCCaEGEyWOLe6kiLhILyenjvolpGXnRhiOg/viewform",
    "note": "",
-   "status": "",
+   "status": "Full: interest list only",
    "profile_url": "https://www.sfusd.edu/school/alamo-elementary-school",
    "start": null,
    "end": null,
@@ -10345,10 +10345,10 @@
    "raw_time": "8:15-9:15 am",
    "start": "08:15",
    "end": "09:15",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-26",
-   "full_since": null
+   "full_since": "2026-12-26"
   },
   {
    "id": "Alvarado Elementary|2027-01-22|8:30-9:30am",
