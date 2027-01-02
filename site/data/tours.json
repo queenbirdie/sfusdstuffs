@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:14-08:00",
+ "updated": "2027-01-01T23:24-08:00",
  "first_run": "2026-10-05",
  "source": "https://www.sfusd.edu/schools/enroll/discover/sfusd-school-tours",
  "schools": [
@@ -8845,10 +8845,10 @@
    "raw_time": "8:30-9:30am",
    "start": "08:30",
    "end": "09:30",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2027-01-01",
-   "full_since": null
+   "full_since": "2027-01-01"
   },
   {
    "id": "Feinstein Elementary|2027-01-08|8:30-9:30",
@@ -9040,10 +9040,10 @@
    "raw_time": "10:00-11:00 am",
    "start": "10:00",
    "end": "11:00",
-   "status": "open",
+   "status": "full",
    "first_seen": "2026-10-05",
    "last_seen": "2027-01-01",
-   "full_since": null
+   "full_since": "2027-01-01"
   },
   {
    "id": "Carmichael\u00a0TK-8 School|2027-01-08|10:00-10:30am",
